@@ -1,0 +1,13 @@
+name: distressed-credit-env
+version: 0.1.0
+description: >
+  An OpenEnv-compatible RL environment simulating Chapter 11 corporate restructuring
+  negotiations. The agent plays the Ad Hoc Committee of Senior Unsecured Noteholders
+  and must negotiate a Plan of Reorganization that maximizes creditor recovery value.
+author: Michael
+tags: [finance, distressed-debt, restructuring, multi-agent, long-horizon]
+action_type: NegotiationAction
+observation_type: NegotiationObservation
+state_type: NegotiationState
+max_steps: 10
+hub_space: null  # To be filled when deployed to HuggingFace Spaces

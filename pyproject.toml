@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "distressed-credit-env"
+version = "0.1.0"
+description = "An OpenEnv RL environment for Chapter 11 corporate restructuring negotiation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Michael" },
+]
+
+dependencies = [
+    "openenv-core",
+    "pydantic>=2.0",
+    "fastapi",
+    "uvicorn",
+    "numpy",
+    "pandas",
+    "httpx",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "jupyter",
+    "matplotlib",
+    "pandas",
+]
+
+[tool.setuptools.packages.find]
+include = ["distressed_credit_env*"]
